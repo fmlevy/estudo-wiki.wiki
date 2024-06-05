@@ -1,5 +1,5 @@
 * [Home](https://github.com/fmlevy/estudo-wiki/wiki)
 * [Página 1](https://github.com/fmlevy/estudo-wiki/wiki/Página-1)
-* [Tutorial](https://github.com/geofisicandoteste/estudo-wiki/wiki/Tutorial)
+* [Tutorial](https://github.com/fmlevy/estudo-wiki/wiki/Meu-Tutorial)
   * [Github Pages](https://github.com/geofisicandoteste/estudo-wiki/wiki/Tutorial#github-pages)
-  * [Aplicação Estática](https://github.com/geofisicandoteste/estudo-wiki/wiki/Tutorial#aplica%C3%A7%C3%A3o-est%C3%A1tica)
+  * [Aplicação Estática](https://github.com/geofisicandoteste/estudo-wiki/wiki/Tutorial#github-pages)
