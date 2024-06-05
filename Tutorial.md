@@ -32,4 +32,4 @@ Uma vez que você já tenha o Git instalado, a conta no GitHub e os arquivos da 
 
 Criando um repositório no GitHub Ao acessar sua conta, você terá uma opção de criar um novo repositório no canto superior direito (um ícone de '+' ao lado da sua imagem de perfil).
 
-[⬆️ Ir para o topo. ](https://github.com/fmlevy/estudo-wiki/wiki/Meu-Tutorial#github-pages)
+[⬆️ Ir para o topo. ](https://github.com/fmlevy/estudo-wiki/wiki/Tutorial#github-pages)
