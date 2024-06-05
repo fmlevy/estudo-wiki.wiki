@@ -4,7 +4,7 @@
 
 Por isso, este post visa apresentar um método de hospedar aplicações web de páginas estáticas (HTML, CSS e JS), utilizando o GitHub Pages, uma ferramenta disponível no próprio GitHub. Se você ainda não entende sobre Git ou GitHub, não se preocupe! Você encontrará nesse artigo um exemplo totalmente prático. Disponibilizei um projeto estático para seguirmos todas as etapas de controle de versão e upload, para assim vermos como hospedar o projeto no GitHub Pages. Mas antes... vamos conhecer um pouco dessa mais sobre essa ferramenta!
 
-# O que é o GitHub Pages?
+## O que é o GitHub Pages?
 
 Ele consiste em um serviço de hospedagem de site estático, ou seja, um projeto que utiliza arquivos HTML, CSS e JavaScript diretamente de um repositório no GitHub. Essa hospedagem ocorre pela execução dos arquivos procedida pela publicação em um site.
 
@@ -12,7 +12,7 @@ A ferramenta permite hospedar o seu site no domínio github.io do GitHub ou no s
 
 Se você deseja conhecer um pouco mais sobre o GitHub Pages, confira mais informações neste link. Além disso, você pode também conferir exemplos de sites neste outro link.
 
-# Preparando o Ambiente
+## Preparando o Ambiente
 
 Antes de realizarmos a hospedagem da nossa aplicação, precisamos instalar o Git em nossa máquina, visto que somente assim conseguiremos subir ela. Uma vez feito isso, ela pode ser disponibilizada em algum link provido pelo mesmo.
 
@@ -22,7 +22,7 @@ Por outro lado, se você utiliza alguma distribuição Linux, embora exista uma 
 
 Com o Git instalado, é necessário criar uma conta no GitHub caso ainda não tenha. Acesse esse link para criá-la.
 
-# Aplicação Estática
+## Aplicação Estática
 
 Como dito anteriormente, faremos a hospedagem de uma aplicação estática. Caso queira utilizar alguma aplicação sua, pode ficar à vontade! Mas, se preferir seguir com a mesma que estarei utilizando nesse post, vou disponibilizar esse link para que você possa fazer o download.
 
@@ -31,3 +31,5 @@ Ao fazer o download, você irá obter uma pasta zipada com um arquivo HTML e dua
 Uma vez que você já tenha o Git instalado, a conta no GitHub e os arquivos da aplicação, vamos para o passo a passo necessário para hospedá-la.
 
 Criando um repositório no GitHub Ao acessar sua conta, você terá uma opção de criar um novo repositório no canto superior direito (um ícone de '+' ao lado da sua imagem de perfil).
+
+[⬆️ Ir para o topo. ](https://github.com/fmlevy/estudo-wiki/wiki/Meu-Tutorial#github-pages)
